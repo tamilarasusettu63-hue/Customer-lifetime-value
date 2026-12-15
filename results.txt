@@ -1,0 +1,11 @@
+CUSTOMER LIFETIME VALUE (gross margin assumed 60%)
+
+               customers   arpu  monthly_churn     cac     ltv  ltv_to_cac  payback_months
+channel                                                                                   
+Referral             284  300.4            5.0   292.2  3592.2        12.3             1.6
+Organic              537  301.8            6.3   404.6  2877.2         7.1             2.2
+Google Ads           614  293.8            7.5   947.4  2338.5         2.5             5.4
+Instagram Ads        365  292.2           11.7  1050.7  1500.7         1.4             6.0
+
+All customers: monthly churn 7.4%, LTV Rs 2,411, CAC Rs 703, LTV:CAC 3.4
+Marketing spend on channels with LTV:CAC below 3: Rs 965,182 of Rs 1,265,437
